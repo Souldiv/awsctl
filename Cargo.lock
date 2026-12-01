@@ -689,7 +689,7 @@ dependencies = [
  "aws-sdk-sso",
  "aws-sdk-ssooidc",
  "aws-smithy-types-convert",
- "base64 0.22.1",
+ "base64 0.23.1",
  "chrono",
  "clap",
  "confy",
