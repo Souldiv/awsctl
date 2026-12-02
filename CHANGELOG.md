@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.1](https://github.com/Souldiv/awsctl/compare/v1.5.0...v1.5.1) - 2026-12-02
+
+### Other
+
+- first release after 1.2.4 to 1.5.0 were withdrawn; it has the same features as 1.5.0
+
 ## [1.5.0](https://github.com/Souldiv/awsctl/compare/v1.4.0...v1.5.0) - 2026-11-17 [YANKED]
 
 ### Added
