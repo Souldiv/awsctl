@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.5.0](https://github.com/Souldiv/awsctl/compare/v1.4.0...v1.5.0) - 2026-11-17
+## [1.5.0](https://github.com/Souldiv/awsctl/compare/v1.4.0...v1.5.0) - 2026-11-17 [YANKED]
 
 ### Added
 
@@ -17,19 +17,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - remove tunnel contexts from a shared kubeconfig on exit ([#50](https://github.com/Souldiv/awsctl/pull/50))
 
-## [1.4.0](https://github.com/Souldiv/awsctl/compare/v1.3.0...v1.4.0) - 2026-11-06
+## [1.4.0](https://github.com/Souldiv/awsctl/compare/v1.3.0...v1.4.0) - 2026-11-06 [YANKED]
 
 ### Added
 
 - tunnel to several EKS clusters, keep them alive, and show their status ([#48](https://github.com/Souldiv/awsctl/pull/48))
 
-## [1.3.0](https://github.com/Souldiv/awsctl/compare/v1.2.4...v1.3.0) - 2026-11-06
+## [1.3.0](https://github.com/Souldiv/awsctl/compare/v1.2.4...v1.3.0) - 2026-11-06 [YANKED]
 
 ### Added
 
 - add eks --tunnel to reach private clusters over SSM ([#46](https://github.com/Souldiv/awsctl/pull/46))
 
-## [1.2.4](https://github.com/Souldiv/awsctl/releases/tag/v1.2.4) - 2026-11-02
+## [1.2.4](https://github.com/Souldiv/awsctl/releases/tag/v1.2.4) - 2026-11-02 [YANKED]
 
 ### Fixed
 
